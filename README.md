@@ -57,9 +57,31 @@ TypeScript de ponta a ponta:
 - [ ] **Marco 3 — Entrada, retornos e oficinas:** triagem, retorno pendente e presença nas oficinas
 - [ ] **Marco 4 — Relatórios e apresentação:** produção mensal, auditoria, testes, deploy de demonstração e README final
 
+## Estrutura do repositório
+
+```text
+apps/
+  web/   Frontend React + Vite + TypeScript
+  api/   Backend NestJS + TypeScript
+docs/    Decisões técnicas, diário de aprendizado e preparação para entrevista
+```
+
+Monorepo simples com npm workspaces: um `package.json` na raiz coordena os dois apps, sem ferramenta extra de monorepo por enquanto.
+
 ## Como rodar
 
-Em construção — as instruções chegam com o Marco 0 (monorepo e Docker Compose).
+Pré-requisito: Node.js 20 ou superior.
+
+```bash
+npm install        # instala as dependências dos dois apps
+npm run dev:api    # API NestJS em http://localhost:3000
+npm run dev:web    # Frontend Vite em http://localhost:5173
+npm run build      # build dos dois apps
+npm run lint       # lint dos dois apps
+npm test           # testes da API
+```
+
+O banco de dados (PostgreSQL via Docker Compose) chega na próxima etapa do Marco 0.
 
 ## Privacidade
 

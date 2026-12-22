@@ -16,3 +16,6 @@ Só dados fictícios no código, no seed e na demonstração. O relatório de pr
 
 ## "O que você faria diferente / próximos passos?"
 Lembretes automáticos para o retorno pendente, testes mais amplos das regras de fila e, se um dia houvesse uso real, adequação formal à LGPD e integração com os sistemas oficiais — hoje é um projeto de estudo.
+
+## "Por que monorepo? E por que sem Turborepo/Nx?"
+Front e back são do mesmo produto e evoluem juntos; um repositório só simplifica versionamento e portfólio. Comecei com npm workspaces, que já resolve dependências e scripts compartilhados. Turborepo ou Nx entram quando houver dor real — builds lentos, muitos pacotes —, não por antecipação.
